@@ -25,15 +25,15 @@ lembrança. Ao fim, mostra a pontuação e oferece outra rodada.
 > - C) Eletrocardiograma
 > - D) Exame de urina
 
-**Resposta correta:** B) Ultrassonografia.
+**Resposta correta** — B) Ultrassonografia.
 
 
 ## Uso de IA e verificação
 
 O ChatGPT foi usado na elaboração das perguntas, na implementação do quiz em
-Dart e na redação deste README. O conteúdo foi adaptado à história da família:
-o jogo retoma a Boutique Maria Clara, do desafio anterior, e apresenta
-lembranças da gestação e dos preparativos narradas pela Débora.
+Dart e na redação deste README. A adaptação à história da família incluiu a referência à Boutique Maria Clara,
+do desafio anterior, e as lembranças da gestação e dos preparativos narradas
+pela Débora.
 
 O quiz foi verificado com `dart analyze`, `dart test` e partidas no terminal.
 As partidas cobriram acertos, erros, respostas vazias ou inválidas, letras
