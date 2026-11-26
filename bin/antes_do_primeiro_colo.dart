@@ -16,7 +16,16 @@ void main() {
   if (nome == null) return;
 
   print('\nBem-vindo ao quiz, $nome! Responda com A, B, C ou D.');
-  jogar(nome);
+  while (true) {
+    final acertos = jogarRodada();
+    if (acertos == null) return;
+
+    mostrarResultado(nome, acertos, perguntas.length);
+    final repetir = lerOpcao('\nQuer jogar de novo? (S/N) ', ['S', 'N']);
+    if (repetir != 'S') break;
+  }
+
+  print('Até a próxima, $nome!');
 }
 
 String? lerNome() {
@@ -39,7 +48,7 @@ String? lerOpcao(String mensagem, Iterable<String> opcoes) {
   }
 }
 
-void jogar(String nome) {
+int? jogarRodada() {
   var acertos = 0;
 
   for (var indice = 0; indice < perguntas.length; indice++) {
@@ -52,7 +61,7 @@ void jogar(String nome) {
     }
 
     final resposta = lerOpcao('Sua resposta: ', pergunta.alternativas.keys);
-    if (resposta == null) return;
+    if (resposta == null) return null;
 
     if (resposta == pergunta.respostaCorreta) {
       acertos++;
@@ -65,7 +74,7 @@ void jogar(String nome) {
     print('Débora: ${pergunta.lembranca}');
   }
 
-  mostrarResultado(nome, acertos, perguntas.length);
+  return acertos;
 }
 
 void mostrarResultado(String nome, int acertos, int total) {
