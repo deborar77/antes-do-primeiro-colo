@@ -1,0 +1,11 @@
+name: antes_do_primeiro_colo
+description: Quiz de terminal sobre a espera pela chegada de Maria Clara.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.8.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6
